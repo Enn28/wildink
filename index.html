@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17110f">
+  <meta name="description" content="Wild Ink custom printing for jerseys, T-shirts, hoodies and uniforms in Eldoret, Kenya.">
+  <title>Wild Ink | Custom Printing Eldoret</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --ink: #17110f;
+      --orange: #ff5a1f;
+      --cream: #f4efe5;
+      --white: #fffdfa;
+      --line: rgba(23, 17, 15, 0.15);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      color: var(--ink);
+      background: var(--cream);
+      font-family: "DM Sans", sans-serif;
+      line-height: 1.5;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .header {
+      position: absolute;
+      z-index: 20;
+      width: 100%;
+      color: var(--white);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .nav {
+      height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      color: var(--orange);
+    }
+
+    .brand-mark svg {
+      width: 100%;
+    }
+
+    .brand strong {
+      display: block;
+      font-family: "Anton", sans-serif;
+      font-size: 23px;
+      line-height: 1;
+      letter-spacing: 1.5px;
+    }
+
+    .brand small {
+      display: block;
+      margin-top: 5px;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .nav-links a {
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--orange);
+    }
+
+    .nav-cta {
+      padding: 12px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.65);
+    }
+
+    .menu-button {
+      display: none;
+      border: 0;
+      background: none;
+    }
+
+    .hero {
+      min-height: 730px;
+      display: grid;
+      grid-template-columns: 58% 42%;
+      position: relative;
+      color: var(--white);
+      background: var(--ink);
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(23, 17, 15, 0.98) 0%,
+        rgba(23, 17, 15, 0.84) 48%,
+        rgba(23, 17, 15, 0.18) 100%
+      );
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      align-self: center;
+      padding-top: 95px;
+    }
+
+    .eyebrow {
+      margin-bottom: 18px;
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    .eyebrow.dark {
+      color: #a53714;
+    }
+
+    .hero h1,
+    .section h2,
+    .contact h2 {
+      font-family: "Anton", sans-serif;
+      font-weight: 400;
+      line-height: 0.88;
+      letter-spacing: -1px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      max-width: 700px;
+      font-size: clamp(78px, 10vw, 150px);
+    }
+
+    .hero h1 span {
+      color: var(--orange);
+    }
+
+    .hero-copy {
+      max-width: 510px;
+      margin: 30px 0;
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 17px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+    }
+
+    .button {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border: 1px solid transparent;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .button-primary {
+      background: var(--orange);
+      color: var(--white);
+    }
+
+    .button-primary:hover {
+      background: #d94111;
+      transform: translateY(-2px);
+    }
+
+    .button-outline {
+      border-color: rgba(255, 255, 255, 0.5);
+      color: var(--white);
+    }
+
+    .button-outline:hover {
+      border-color: var(--white);
+    }
+
+    .hero-image {
+      height: 100%;
+      grid-column: 2;
+    }
+
+    .hero-image img {
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(0.75) contrast(1.05);
+    }
+
+    .ticker {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: var(--white);
+      background: var(--orange);
+      font-family: "Anton", sans-serif;
+      font-size: 23px;
+      letter-spacing: 2px;
+      white-space: nowrap;
+    }
+
+    .ticker div {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      min-width: max-content;
+      animation: ticker 18s linear infinite;
+    }
+
+    .ticker b {
+      font-size: 14px;
+    }
+
+    @keyframes ticker {
+      to {
+        transform: translateX(-35%);
+      }
+    }
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      margin-bottom: 50px;
+    }
+
+    .section h2,
+    .contact h2 {
+      font-size: clamp(58px, 8vw, 100px);
+    }
+
+    .section-heading > p {
+      max-width: 380px;
+      margin-bottom: 8px;
+      color: #685e57;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card {
+      position: relative;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+
+    .service-card img {
+      height: 330px;
+      object-fit: cover;
+      filter: grayscale(15%);
+    }
+
+    .service-card h3 {
+      padding: 24px 24px 5px;
+      font-family: "Anton", sans-serif;
+      font-size: 25px;
+      font-weight: 400;
+      text-transform: uppercase;
+    }
+
+    .service-card p {
+      min-height: 72px;
+      padding: 5px 24px 24px;
+      color: #685e57;
+      font-size: 14px;
+    }
+
+    .service-number {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      background: var(--orange);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .work {
+      color: var(--white);
+      background: var(--ink);
+    }
+
+    .light-heading {
+      color: var(--white);
+    }
+
+    .text-link {
+      margin-bottom: 10px;
+      border-bottom: 1px solid var(--orange);
+      color: var(--orange);
+      font-weight: 700;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      grid-template-rows: repeat(2, 270px);
+      gap: 18px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+    }
+
+    .gallery-tall {
+      grid-row: 1 / 3;
+    }
+
+    .gallery-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.04);
+    }
+
+    .process {
+      background: var(--cream);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 55px;
+      border-top: 1px solid var(--line);
+    }
+
+    .steps article {
+      min-height: 230px;
+      padding: 28px 35px 20px 0;
+      border-right: 1px solid var(--line);
+    }
+
+    .steps article + article {
+      padding-left: 35px;
+    }
+
+    .steps article:last-child {
+      border-right: 0;
+    }
+
+    .steps span {
+      color: var(--orange);
+      font-family: "Anton", sans-serif;
+      font-size: 38px;
+    }
+
+    .steps h3 {
+      margin: 32px 0 10px;
+      font-size: 20px;
+    }
+
+    .steps p {
+      color: #685e57;
+      font-size: 14px;
+    }
+
+    .contact {
+      color: var(--white);
+      background: var(--orange);
+      padding: 100px 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .contact .eyebrow {
+      color: var(--ink);
+    }
+
+    .quote-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .quote-form label {
+      display: grid;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .quote-form label:nth-child(4),
+    .quote-form button {
+      grid-column: 1 / 3;
+    }
+
+    .quote-form input,
+    .quote-form select,
+    .quote-form textarea {
+      width: 100%;
+      border: 0;
+      border-radius: 0;
+      outline: 0;
+      padding: 14px;
+      color: var(--ink);
+      background: var(--white);
+      font: 14px "DM Sans", sans-serif;
+    }
+
+    .quote-form input,
+    .quote-form select {
+      height: 48px;
+    }
+
+    .quote-form textarea {
+      resize: vertical;
+    }
+
+    .quote-form .button {
+      width: 100%;
+      margin-top: 4px;
+      color: var(--white);
+      background: var(--ink);
+      border: 0;
+    }
+
+    footer {
+      color: var(--white);
+      background: #100c0b;
+      padding: 38px 0;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: center;
+    }
+
+    .footer-contact {
+      display: grid;
+      justify-self: center;
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .footer-grid > p {
+      justify-self: end;
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 12px;
+    }
+
+    .footer-brand {
+      color: var(--white);
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      z-index: 30;
+      right: 18px;
+      bottom: 18px;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      padding: 12px 18px;
+      border: 3px solid var(--white);
+      border-radius: 30px;
+      color: var(--white);
+      background: #1fa855;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    @media (max-width: 900px) {
+      .container {
+        width: min(100% - 32px, 1180px);
+      }
+
+      .menu-button {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        align-content: center;
+        gap: 5px;
+        color: var(--white);
+      }
+
+      .menu-button span {
+        width: 24px;
+        height: 2px;
+        display: block;
+        background: currentColor;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 88px;
+        left: 16px;
+        right: 16px;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px;
+        color: var(--ink);
+        background: var(--white);
+      }
+
+      .nav-links.open {
+        display: grid;
+      }
+
+      .nav-links a {
+        padding: 14px;
+      }
+
+      .nav-cta {
+        margin-top: 5px;
+        color: var(--white);
+        background: var(--ink);
+      }
+
+      .hero {
+        min-height: 670px;
+        grid-template-columns: 1fr;
+      }
+
+      .hero::after {
+        background: linear-gradient(
+          90deg,
+          rgba(23, 17, 15, 0.96),
+          rgba(23, 17, 15, 0.58)
+        );
+      }
+
+      .hero-image {
+        position: absolute;
+        inset: 0;
+      }
+
+      .hero-content {
+        width: min(100% - 32px, 1180px);
+      }
+
+      .hero h1 {
+        font-size: clamp(70px, 20vw, 115px);
+      }
+
+      .service-grid,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card img {
+        height: 380px;
+      }
+
+      .steps article,
+      .steps article + article {
+        min-height: 180px;
+        padding: 24px 0;
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .footer-contact,
+      .footer-grid > p {
+        justify-self: start;
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header {
+        background: rgba(23, 17, 15, 0.35);
+      }
+
+      .brand-mark {
+        width: 40px;
+      }
+
+      .brand strong {
+        font-size: 20px;
+      }
+
+      .hero {
+        min-height: 620px;
+      }
+
+      .hero h1 {
+        font-size: 68px;
+      }
+
+      .hero-copy {
+        max-width: 330px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        width: min(260px, 100%);
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .section-heading {
+        display: grid;
+        gap: 22px;
+      }
+
+      .section h2,
+      .contact h2 {
+        font-size: 54px;
+      }
+
+      .service-card img {
+        height: 300px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: 320px 230px 230px;
+      }
+
+      .gallery-tall {
+        grid-row: auto;
+      }
+
+      .quote-form {
+        grid-template-columns: 1fr;
+      }
+
+      .quote-form label:nth-child(4),
+      .quote-form button {
+        grid-column: auto;
+      }
+
+      .contact {
+        padding: 75px 0;
+      }
+
+      .ticker {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Wild Ink home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <circle cx="32" cy="38" r="18" fill="currentColor"/>
+            <circle cx="16" cy="19" r="9" fill="currentColor"/>
+            <circle cx="32" cy="13" r="9" fill="currentColor"/>
+            <circle cx="48" cy="19" r="9" fill="currentColor"/>
+          </svg>
+        </span>
+
+        <span>
+          <strong>WILD INK</strong>
+          <small>ELDORET · KENYA</small>
+        </span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#work">Our Work</a>
+        <a href="#process">How It Works</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content container">
+        <p class="eyebrow">Custom apparel printing · Eldoret</p>
+        <h1>WEAR YOUR<br><span>WILD.</span></h1>
+        <p class="hero-copy">
+          Bold jerseys, statement T-shirts and custom workwear printed for teams,
+          brands and events across Kenya.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Start your order</a>
+          <a class="button button-outline" href="#work">View designs</a>
+        </div>
+      </div>
+
+      <div class="hero-image" role="img" aria-label="Custom printed sports jerseys">
+        <img
+          src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1400&q=85"
+          alt="Sports players wearing jerseys"
+        >
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Products">
+      <div>
+        <span>JERSEYS</span><b>✦</b>
+        <span>T-SHIRTS</span><b>✦</b>
+        <span>HOODIES</span><b>✦</b>
+        <span>UNIFORMS</span><b>✦</b>
+        <span>TEAMWEAR</span><b>✦</b>
+        <span>JERSEYS</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">What we print</p>
+            <h2>MAKE IT YOURS.</h2>
+          </div>
+          <p>
+            From one standout piece to a full team kit, we bring your design to life.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=900&q=85"
+              alt="Custom sports jersey"
+            >
+            <div class="service-number">01</div>
+            <h3>Jerseys &amp; Teamwear</h3>
+            <p>Football, basketball, running and corporate team kits.</p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85"
+              alt="Custom T-shirts"
+            >
+            <div class="service-number">02</div>
+            <h3>T-shirts &amp; Hoodies</h3>
+            <p>Personal pieces, streetwear drops and branded merchandise.</p>
+          </article>
+
+          <article class="service-card">
+            <img
+              src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85"
+              alt="Company uniforms"
+            >
+            <div class="service-number">03</div>
+            <h3>Uniforms &amp; Events</h3>
+            <p>Professional workwear, event kits and promotional apparel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-heading light-heading">
+          <div>
+            <p class="eyebrow">Fresh from the press</p>
+            <h2>RECENT WILD.</h2>
+          </div>
+
+          <a
+            href="https://instagram.com/slic_kfits"
+            target="_blank"
+            rel="noopener"
+            class="text-link"
+          >
+            Follow @slic_kfits →
+          </a>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item gallery-tall">
+            <img
+              src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=85"
+              alt="Football jersey print example"
+            >
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1583743814966-8936f37f4abf?auto=format&fit=crop&w=900&q=85"
+              alt="Black printed T-shirt"
+            >
+          </div>
+
+          <div class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85"
+              alt="Printed hoodie"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process section" id="process">
+      <div class="container">
+        <p class="eyebrow dark">Simple process</p>
+        <h2>FROM IDEA TO INK.</h2>
+
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Send your idea</h3>
+            <p>Share a sketch, logo or example through WhatsApp.</p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>Approve the design</h3>
+            <p>We confirm the artwork, colours and sizing.</p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>Print &amp; collect</h3>
+            <p>We print, quality-check and prepare your order.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Ready to make something wild?</p>
+          <h2>LET’S PRINT.</h2>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+          <label>
+            Your name
+            <input type="text" name="name" placeholder="e.g. James" required>
+          </label>
+
+          <label>
+            What do you need?
+            <select name="service" required>
+              <option value="">Select a product</option>
+              <option>Custom jerseys</option>
+              <option>T-shirts / hoodies</option>
+              <option>Team uniforms</option>
+              <option>Event merchandise</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label>
+            Quantity
+            <input type="number" name="quantity" min="1" placeholder="e.g. 20" required>
+          </label>
+
+          <label>
+            Order details
+            <textarea
+              name="details"
+              rows="3"
+              placeholder="Sizes, colours, deadline..."
+            ></textarea>
+          </label>
+
+          <button class="button button-primary" type="submit">
+            Send on WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <a class="brand footer-brand" href="#top" aria-label="Wild Ink home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <circle cx="32" cy="38" r="18" fill="currentColor"/>
+            <circle cx="16" cy="19" r="9" fill="currentColor"/>
+            <circle cx="32" cy="13" r="9" fill="currentColor"/>
+            <circle cx="48" cy="19" r="9" fill="currentColor"/>
+          </svg>
+        </span>
+
+        <span>
+          <strong>WILD INK</strong>
+          <small>ELDORET · KENYA</small>
+        </span>
+      </a>
+
+      <div class="footer-contact">
+        <a href="tel:+254793960479">0793 960 479</a>
+        <a
+          href="https://instagram.com/slic_kfits"
+          target="_blank"
+          rel="noopener"
+        >
+          Instagram · @slic_kfits
+        </a>
+      </div>
+
+      <p>© <span id="year"></span> Wild Ink. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/254793960479"
+    target="_blank"
+    rel="noopener"
+    aria-label="Chat with Wild Ink on WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <script>
+    const menuButton = document.querySelector(".menu-button");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("quoteForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const form = event.currentTarget;
+      const data = new FormData(form);
+
+      const message = [
+        "Hello Wild Ink, I would like to make an order:",
+        "",
+        `Name: ${data.get("name")}`,
+        `Product: ${data.get("service")}`,
+        `Quantity: ${data.get("quantity")}`,
+        `Details: ${data.get("details") || "No extra details"}`
+      ].join("\n");
+
+      window.open(
+        `https://wa.me/254793960479?text=${encodeURIComponent(message)}`,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
+  </script>
+</body>
+</html>
